@@ -1,0 +1,9 @@
+services:
+  newapi-pig-home:
+    build: .
+    container_name: newapi-pig-home
+    env_file:
+      - .env
+    ports:
+      - "${PORT:-34176}:${PORT:-34176}"
+    restart: unless-stopped

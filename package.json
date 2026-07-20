@@ -1,0 +1,14 @@
+{
+  "name": "newapi-pig-home",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dockerized embeddable interactive homepage for NEWAPI.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
